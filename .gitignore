@@ -1,0 +1,5 @@
+# Never commit exports: they hold your prompts, pasted text and images.
+claude-history-*.html
+Images/
+Claude History/
+__pycache__/
