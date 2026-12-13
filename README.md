@@ -158,3 +158,7 @@ rm ~/.claude/commands/history.md ~/.claude/commands/history-export.md ~/.claude/
 ```
 
 Your exports in `Claude History` are not touched.
+
+## License
+
+[MIT](LICENSE)
