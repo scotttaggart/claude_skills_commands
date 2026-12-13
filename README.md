@@ -29,7 +29,7 @@ Both cover **every project** on your machine, not just the one you are in.
 Clone the repository, then copy the three files into your personal Claude Code folder.
 
 ```bash
-git clone https://gitlab.com/scottttaggart/claude_skills_commands.git
+git clone https://github.com/scotttaggart/claude_skills_commands.git
 cd claude_skills_commands
 mkdir -p ~/.claude/commands ~/.claude/scripts
 cp -i commands/history.md commands/history-export.md ~/.claude/commands/
